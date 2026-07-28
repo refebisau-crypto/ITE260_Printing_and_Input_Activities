@@ -1,0 +1,7 @@
+print("===== STUDENT INFORMATION =====")
+print("Name: Ibis, Rein Gian F.")
+print("Age: 18")
+print("Course: BSIT")
+print("Section: 1BSIT-S9")
+print("Address: Purok 4, Sto rosario old, Zaragoza, Nueva Ecija, Philippines, 3110")
+print("Favorite Hobbie: Games")
